@@ -23166,6 +23166,196 @@ exports[`WindowsBuilder for version 3.14.10 identifies the correct additional pa
 
 exports[`WindowsBuilder for version 3.14.10 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
 
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath\\v3.14.11",
+  "Extract defaultDownloadPath\\v3.14.11 to defaultExtractedPath\\extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath\\v3.14.11",
+  "Copy folder defaultExtractedPath\\extractedv3.14.11\\python-cpython to tmpDir\\CPython3.14.11arm64win32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.14.11",
+  "Throw "Unsupported architecture"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch x64 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath\\v3.14.11",
+  "Extract defaultDownloadPath\\v3.14.11 to defaultExtractedPath\\extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath\\v3.14.11",
+  "Copy folder defaultExtractedPath\\extractedv3.14.11\\python-cpython to tmpDir\\CPython3.14.11x64win32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.14.11",
+  "Execute command "tmpDir\\CPython3.14.11x64win32\\PCbuild\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.14.11x64win32\\Tools\\msi\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.14.11x64win32\\PCbuild\\build.bat -p x64 -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.14.11x64win32\\PCbuild\\build.bat -p x64 -d -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.14.11x64win32\\Doc\\make.bat html"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.14.11x64win32\\Tools\\msi\\launcher\\launcher.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.14.11x64win32\\Tools\\msi\\bundle\\snapshot.wixproj /p:Platform=x64 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command "powershell attrib -h -r /d /s "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Execute command "tmpDir\\CPython3.14.11x64win32\\PCbuild\\amd64\\en-us\\python-v3.14.11.exe /quiet TargetDir=tmpDir\\CPython3.14.11x64win32\\win32pythonInstalledFolder CompileAll=1 Include_launcher=0 InstallLauncherAllUsers=0"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch x86 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath\\v3.14.11",
+  "Extract defaultDownloadPath\\v3.14.11 to defaultExtractedPath\\extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath\\v3.14.11",
+  "Copy folder defaultExtractedPath\\extractedv3.14.11\\python-cpython to tmpDir\\CPython3.14.11x86win32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.14.11",
+  "Execute command "tmpDir\\CPython3.14.11x86win32\\PCbuild\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.14.11x86win32\\Tools\\msi\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.14.11x86win32\\PCbuild\\build.bat -p x86 -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.14.11x86win32\\PCbuild\\build.bat -p x86 -d -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.14.11x86win32\\Doc\\make.bat html"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.14.11x86win32\\Tools\\msi\\launcher\\launcher.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.14.11x86win32\\Tools\\msi\\bundle\\snapshot.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command "powershell attrib -h -r /d /s "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Execute command "tmpDir\\CPython3.14.11x86win32\\PCbuild\\win32\\en-us\\python-v3.14.11.exe /quiet TargetDir=tmpDir\\CPython3.14.11x86win32\\win32pythonInstalledFolder CompileAll=1 Include_launcher=0 InstallLauncherAllUsers=0"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch arm64 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath\\v3.14.11",
+  "Extract defaultDownloadPath\\v3.14.11 to defaultExtractedPath\\extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath\\v3.14.11",
+  "Copy folder defaultExtractedPath\\extractedv3.14.11\\python-cpython to tmpDir\\CPython3.14.11arm64-freethreadedwin32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.14.11",
+  "Throw "Unsupported architecture"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch x64 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath\\v3.14.11",
+  "Extract defaultDownloadPath\\v3.14.11 to defaultExtractedPath\\extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath\\v3.14.11",
+  "Copy folder defaultExtractedPath\\extractedv3.14.11\\python-cpython to tmpDir\\CPython3.14.11x64-freethreadedwin32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.14.11",
+  "Execute command "tmpDir\\CPython3.14.11x64-freethreadedwin32\\PCbuild\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.14.11x64-freethreadedwin32\\Tools\\msi\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.14.11x64-freethreadedwin32\\PCbuild\\build.bat -p x64 -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.14.11x64-freethreadedwin32\\PCbuild\\build.bat -p x64 -d -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.14.11x64-freethreadedwin32\\Doc\\make.bat html"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.14.11x64-freethreadedwin32\\Tools\\msi\\launcher\\launcher.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.14.11x64-freethreadedwin32\\Tools\\msi\\bundle\\snapshot.wixproj /p:Platform=x64 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command "powershell attrib -h -r /d /s "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Execute command "tmpDir\\CPython3.14.11x64-freethreadedwin32\\PCbuild\\amd64\\en-us\\python-v3.14.11.exe /quiet TargetDir=tmpDir\\CPython3.14.11x64-freethreadedwin32\\win32pythonInstalledFolder CompileAll=1 Include_launcher=0 InstallLauncherAllUsers=0 Include_freethreaded=1"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch x86 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath\\v3.14.11",
+  "Extract defaultDownloadPath\\v3.14.11 to defaultExtractedPath\\extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath\\v3.14.11",
+  "Copy folder defaultExtractedPath\\extractedv3.14.11\\python-cpython to tmpDir\\CPython3.14.11x86-freethreadedwin32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.14.11",
+  "Execute command "tmpDir\\CPython3.14.11x86-freethreadedwin32\\PCbuild\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.14.11x86-freethreadedwin32\\Tools\\msi\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.14.11x86-freethreadedwin32\\PCbuild\\build.bat -p x86 -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.14.11x86-freethreadedwin32\\PCbuild\\build.bat -p x86 -d -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.14.11x86-freethreadedwin32\\Doc\\make.bat html"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.14.11x86-freethreadedwin32\\Tools\\msi\\launcher\\launcher.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.14.11x86-freethreadedwin32\\Tools\\msi\\bundle\\snapshot.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command "powershell attrib -h -r /d /s "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Execute command "tmpDir\\CPython3.14.11x86-freethreadedwin32\\PCbuild\\win32\\en-us\\python-v3.14.11.exe /quiet TargetDir=tmpDir\\CPython3.14.11x86-freethreadedwin32\\win32pythonInstalledFolder CompileAll=1 Include_launcher=0 InstallLauncherAllUsers=0 Include_freethreaded=1"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch arm64 1`] = `
+[
+  "Recursively remove path installPath\\python.exe",
+  "Create symlink in path installPath\\python.exe pointing to installPath\\python3.14t.exe",
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x64 1`] = `
+[
+  "Recursively remove path installPath\\python.exe",
+  "Create symlink in path installPath\\python.exe pointing to installPath\\python3.14t.exe",
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x86 1`] = `
+[
+  "Recursively remove path installPath\\python.exe",
+  "Create symlink in path installPath\\python.exe pointing to installPath\\python3.14t.exe",
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch arm64 1`] = `
+[
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch x64 1`] = `
+[
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch x86 1`] = `
+[
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.14.11 identifies the correct additional paths to cache for arch arm64 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.14.11 identifies the correct additional paths to cache for arch arm64 for a freethreaded build 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x64 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x64 for a freethreaded build 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
+
 exports[`WindowsBuilder for version 3.15.0 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
 [
   "Execute command "vswhere "",
@@ -23735,3 +23925,193 @@ exports[`WindowsBuilder for version 3.15.2 identifies the correct additional pat
 exports[`WindowsBuilder for version 3.15.2 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
 
 exports[`WindowsBuilder for version 3.15.2 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath\\v3.15.3",
+  "Extract defaultDownloadPath\\v3.15.3 to defaultExtractedPath\\extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath\\v3.15.3",
+  "Copy folder defaultExtractedPath\\extractedv3.15.3\\python-cpython to tmpDir\\CPython3.15.3arm64win32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.15.3",
+  "Throw "Unsupported architecture"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch x64 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath\\v3.15.3",
+  "Extract defaultDownloadPath\\v3.15.3 to defaultExtractedPath\\extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath\\v3.15.3",
+  "Copy folder defaultExtractedPath\\extractedv3.15.3\\python-cpython to tmpDir\\CPython3.15.3x64win32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.15.3",
+  "Execute command "tmpDir\\CPython3.15.3x64win32\\PCbuild\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.15.3x64win32\\Tools\\msi\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.15.3x64win32\\PCbuild\\build.bat -p x64 -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.15.3x64win32\\PCbuild\\build.bat -p x64 -d -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.15.3x64win32\\Doc\\make.bat html"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.15.3x64win32\\Tools\\msi\\launcher\\launcher.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.15.3x64win32\\Tools\\msi\\bundle\\snapshot.wixproj /p:Platform=x64 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command "powershell attrib -h -r /d /s "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Execute command "tmpDir\\CPython3.15.3x64win32\\PCbuild\\amd64\\en-us\\python-v3.15.3.exe /quiet TargetDir=tmpDir\\CPython3.15.3x64win32\\win32pythonInstalledFolder CompileAll=1 Include_launcher=0 InstallLauncherAllUsers=0"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch x86 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath\\v3.15.3",
+  "Extract defaultDownloadPath\\v3.15.3 to defaultExtractedPath\\extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath\\v3.15.3",
+  "Copy folder defaultExtractedPath\\extractedv3.15.3\\python-cpython to tmpDir\\CPython3.15.3x86win32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.15.3",
+  "Execute command "tmpDir\\CPython3.15.3x86win32\\PCbuild\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.15.3x86win32\\Tools\\msi\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.15.3x86win32\\PCbuild\\build.bat -p x86 -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.15.3x86win32\\PCbuild\\build.bat -p x86 -d -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.15.3x86win32\\Doc\\make.bat html"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.15.3x86win32\\Tools\\msi\\launcher\\launcher.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.15.3x86win32\\Tools\\msi\\bundle\\snapshot.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command "powershell attrib -h -r /d /s "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Execute command "tmpDir\\CPython3.15.3x86win32\\PCbuild\\win32\\en-us\\python-v3.15.3.exe /quiet TargetDir=tmpDir\\CPython3.15.3x86win32\\win32pythonInstalledFolder CompileAll=1 Include_launcher=0 InstallLauncherAllUsers=0"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch arm64 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath\\v3.15.3",
+  "Extract defaultDownloadPath\\v3.15.3 to defaultExtractedPath\\extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath\\v3.15.3",
+  "Copy folder defaultExtractedPath\\extractedv3.15.3\\python-cpython to tmpDir\\CPython3.15.3arm64-freethreadedwin32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.15.3",
+  "Throw "Unsupported architecture"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch x64 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath\\v3.15.3",
+  "Extract defaultDownloadPath\\v3.15.3 to defaultExtractedPath\\extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath\\v3.15.3",
+  "Copy folder defaultExtractedPath\\extractedv3.15.3\\python-cpython to tmpDir\\CPython3.15.3x64-freethreadedwin32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.15.3",
+  "Execute command "tmpDir\\CPython3.15.3x64-freethreadedwin32\\PCbuild\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.15.3x64-freethreadedwin32\\Tools\\msi\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.15.3x64-freethreadedwin32\\PCbuild\\build.bat -p x64 -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.15.3x64-freethreadedwin32\\PCbuild\\build.bat -p x64 -d -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.15.3x64-freethreadedwin32\\Doc\\make.bat html"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.15.3x64-freethreadedwin32\\Tools\\msi\\launcher\\launcher.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.15.3x64-freethreadedwin32\\Tools\\msi\\bundle\\snapshot.wixproj /p:Platform=x64 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command "powershell attrib -h -r /d /s "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Execute command "tmpDir\\CPython3.15.3x64-freethreadedwin32\\PCbuild\\amd64\\en-us\\python-v3.15.3.exe /quiet TargetDir=tmpDir\\CPython3.15.3x64-freethreadedwin32\\win32pythonInstalledFolder CompileAll=1 Include_launcher=0 InstallLauncherAllUsers=0 Include_freethreaded=1"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch x86 1`] = `
+[
+  "Execute command "vswhere "",
+  "Execute command "vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" "",
+  "Execute command "vswhere -property installationPath "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath\\v3.15.3",
+  "Extract defaultDownloadPath\\v3.15.3 to defaultExtractedPath\\extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath\\v3.15.3",
+  "Copy folder defaultExtractedPath\\extractedv3.15.3\\python-cpython to tmpDir\\CPython3.15.3x86-freethreadedwin32",
+  "Recursively remove path defaultExtractedPath\\extractedv3.15.3",
+  "Execute command "tmpDir\\CPython3.15.3x86-freethreadedwin32\\PCbuild\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.15.3x86-freethreadedwin32\\Tools\\msi\\get_externals.bat "",
+  "Execute command "tmpDir\\CPython3.15.3x86-freethreadedwin32\\PCbuild\\build.bat -p x86 -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.15.3x86-freethreadedwin32\\PCbuild\\build.bat -p x86 -d -e "/p:PlatformToolset=v143" "/p:WindowsTargetPlatformVersion=10.0.17763.0""",
+  "Execute command "tmpDir\\CPython3.15.3x86-freethreadedwin32\\Doc\\make.bat html"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.15.3x86-freethreadedwin32\\Tools\\msi\\launcher\\launcher.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command ""vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\\**\\Bin\\MSBuild.exe" " tmpDir\\CPython3.15.3x86-freethreadedwin32\\Tools\\msi\\bundle\\snapshot.wixproj /p:Platform=x86 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0.17763.0"",
+  "Execute command "powershell attrib -h -r /d /s "",
+  "Download https://aka.ms/vs/17/release/vs_enterprise.exe to tmpDir\\vs_installer.exe",
+  "Recursively remove path tmpDir\\vs_installer.exe",
+  "Execute command "tmpDir\\CPython3.15.3x86-freethreadedwin32\\PCbuild\\win32\\en-us\\python-v3.15.3.exe /quiet TargetDir=tmpDir\\CPython3.15.3x86-freethreadedwin32\\win32pythonInstalledFolder CompileAll=1 Include_launcher=0 InstallLauncherAllUsers=0 Include_freethreaded=1"",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch arm64 1`] = `
+[
+  "Recursively remove path installPath\\python.exe",
+  "Create symlink in path installPath\\python.exe pointing to installPath\\python3.15t.exe",
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x64 1`] = `
+[
+  "Recursively remove path installPath\\python.exe",
+  "Create symlink in path installPath\\python.exe pointing to installPath\\python3.15t.exe",
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x86 1`] = `
+[
+  "Recursively remove path installPath\\python.exe",
+  "Create symlink in path installPath\\python.exe pointing to installPath\\python3.15t.exe",
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch arm64 1`] = `
+[
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch x64 1`] = `
+[
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch x86 1`] = `
+[
+  "Create symlink in path installPath\\python3.exe pointing to installPath\\python.exe",
+]
+`;
+
+exports[`WindowsBuilder for version 3.15.3 identifies the correct additional paths to cache for arch arm64 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.15.3 identifies the correct additional paths to cache for arch arm64 for a freethreaded build 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x64 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x64 for a freethreaded build 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
+
+exports[`WindowsBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;

@@ -1,8 +1,18 @@
 [
   {
     "installer": false,
+    "version": "v3.16.0a2",
+    "zipBall": "https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.16.0a2"
+  },
+  {
+    "installer": false,
     "version": "v3.16.0a1",
     "zipBall": "https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.16.0a1"
+  },
+  {
+    "installer": true,
+    "version": "v3.15.3",
+    "zipBall": "https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3"
   },
   {
     "installer": true,
@@ -93,6 +103,11 @@
     "installer": false,
     "version": "v3.15.0a1",
     "zipBall": "https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.0a1"
+  },
+  {
+    "installer": true,
+    "version": "v3.14.11",
+    "zipBall": "https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11"
   },
   {
     "installer": true,
