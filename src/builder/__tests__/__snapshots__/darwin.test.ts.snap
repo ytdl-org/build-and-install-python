@@ -34248,6 +34248,264 @@ exports[`MacOSBuilder for version 3.14.10 identifies the correct additional path
 
 exports[`MacOSBuilder for version 3.14.10 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
 
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11arm64darwin/tmp",
+  "Cache source directory tmpDir/CPython3.14.11arm64darwin/tmp as tool Python version 3.14.11 for architecture arm64",
+  "Recursively remove path tmpDir/CPython3.14.11arm64darwin/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@3 "",
+  "Execute command "brew --prefix openssl@3 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11arm64darwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/arm64  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@3 "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/arm64 to tmpDir/CPython3.14.11arm64darwin/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch x64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11x64darwin/tmp",
+  "Cache source directory tmpDir/CPython3.14.11x64darwin/tmp as tool Python version 3.14.11 for architecture x64",
+  "Recursively remove path tmpDir/CPython3.14.11x64darwin/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@3 "",
+  "Execute command "brew --prefix openssl@3 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11x64darwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/x64  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@3 "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/x64 to tmpDir/CPython3.14.11x64darwin/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch x86 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11x86darwin/tmp",
+  "Cache source directory tmpDir/CPython3.14.11x86darwin/tmp as tool Python version 3.14.11 for architecture x86",
+  "Recursively remove path tmpDir/CPython3.14.11x86darwin/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@3 "",
+  "Execute command "brew --prefix openssl@3 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11x86darwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/x86  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@3 "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/x86 to tmpDir/CPython3.14.11x86darwin/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch arm64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11arm64-freethreadeddarwin/tmp",
+  "Cache source directory tmpDir/CPython3.14.11arm64-freethreadeddarwin/tmp as tool Python version 3.14.11 for architecture arm64-freethreaded",
+  "Recursively remove path tmpDir/CPython3.14.11arm64-freethreadeddarwin/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@3 "",
+  "Execute command "brew --prefix openssl@3 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11arm64-freethreadeddarwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/arm64-freethreaded  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@3 --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/arm64-freethreaded to tmpDir/CPython3.14.11arm64-freethreadeddarwin/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch x64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11x64-freethreadeddarwin/tmp",
+  "Cache source directory tmpDir/CPython3.14.11x64-freethreadeddarwin/tmp as tool Python version 3.14.11 for architecture x64-freethreaded",
+  "Recursively remove path tmpDir/CPython3.14.11x64-freethreadeddarwin/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@3 "",
+  "Execute command "brew --prefix openssl@3 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11x64-freethreadeddarwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/x64-freethreaded  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@3 --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/x64-freethreaded to tmpDir/CPython3.14.11x64-freethreadeddarwin/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch x86 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11x86-freethreadeddarwin/tmp",
+  "Cache source directory tmpDir/CPython3.14.11x86-freethreadeddarwin/tmp as tool Python version 3.14.11 for architecture x86-freethreaded",
+  "Recursively remove path tmpDir/CPython3.14.11x86-freethreadeddarwin/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@3 "",
+  "Execute command "brew --prefix openssl@3 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11x86-freethreadeddarwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/x86-freethreaded  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@3 --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/x86-freethreaded to tmpDir/CPython3.14.11x86-freethreadeddarwin/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch arm64 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@3 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x64 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@3 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x86 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@3 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch arm64 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@3 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch x64 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@3 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch x86 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@3 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.14.11 identifies the correct additional paths to cache for arch arm64 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.14.11 identifies the correct additional paths to cache for arch arm64 for a freethreaded build 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x64 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x64 for a freethreaded build 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
+
 exports[`MacOSBuilder for version 3.15.0 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
 [
   "Create directory with path tmpDir/CPython3.15.0arm64darwin/tmp",
@@ -35021,3 +35279,261 @@ exports[`MacOSBuilder for version 3.15.2 identifies the correct additional paths
 exports[`MacOSBuilder for version 3.15.2 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
 
 exports[`MacOSBuilder for version 3.15.2 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3arm64darwin/tmp",
+  "Cache source directory tmpDir/CPython3.15.3arm64darwin/tmp as tool Python version 3.15.3 for architecture arm64",
+  "Recursively remove path tmpDir/CPython3.15.3arm64darwin/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@4 "",
+  "Execute command "brew --prefix openssl@4 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3arm64darwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/arm64  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@4 "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/arm64 to tmpDir/CPython3.15.3arm64darwin/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch x64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3x64darwin/tmp",
+  "Cache source directory tmpDir/CPython3.15.3x64darwin/tmp as tool Python version 3.15.3 for architecture x64",
+  "Recursively remove path tmpDir/CPython3.15.3x64darwin/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@4 "",
+  "Execute command "brew --prefix openssl@4 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3x64darwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/x64  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@4 "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/x64 to tmpDir/CPython3.15.3x64darwin/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch x86 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3x86darwin/tmp",
+  "Cache source directory tmpDir/CPython3.15.3x86darwin/tmp as tool Python version 3.15.3 for architecture x86",
+  "Recursively remove path tmpDir/CPython3.15.3x86darwin/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@4 "",
+  "Execute command "brew --prefix openssl@4 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3x86darwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/x86  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@4 "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/x86 to tmpDir/CPython3.15.3x86darwin/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch arm64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3arm64-freethreadeddarwin/tmp",
+  "Cache source directory tmpDir/CPython3.15.3arm64-freethreadeddarwin/tmp as tool Python version 3.15.3 for architecture arm64-freethreaded",
+  "Recursively remove path tmpDir/CPython3.15.3arm64-freethreadeddarwin/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@4 "",
+  "Execute command "brew --prefix openssl@4 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3arm64-freethreadeddarwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/arm64-freethreaded  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@4 --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/arm64-freethreaded to tmpDir/CPython3.15.3arm64-freethreadeddarwin/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch x64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3x64-freethreadeddarwin/tmp",
+  "Cache source directory tmpDir/CPython3.15.3x64-freethreadeddarwin/tmp as tool Python version 3.15.3 for architecture x64-freethreaded",
+  "Recursively remove path tmpDir/CPython3.15.3x64-freethreadeddarwin/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@4 "",
+  "Execute command "brew --prefix openssl@4 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3x64-freethreadeddarwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/x64-freethreaded  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@4 --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/x64-freethreaded to tmpDir/CPython3.15.3x64-freethreadeddarwin/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch x86 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3x86-freethreadeddarwin/tmp",
+  "Cache source directory tmpDir/CPython3.15.3x86-freethreadeddarwin/tmp as tool Python version 3.15.3 for architecture x86-freethreaded",
+  "Recursively remove path tmpDir/CPython3.15.3x86-freethreadeddarwin/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "xcode-select --install "",
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew --prefix zlib "",
+  "Execute command "brew --prefix readline "",
+  "Execute command "brew install openssl@4 "",
+  "Execute command "brew --prefix openssl@4 "",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3x86-freethreadeddarwin",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "brew --prefix sqlite3 "",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/x86-freethreaded  --enable-shared --enable-loadable-sqlite-extensions --enable-optimizations --with-lto --with-openssl=brew --prefix openssl@4 --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/x86-freethreaded to tmpDir/CPython3.15.3x86-freethreadeddarwin/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch arm64 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@4 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x64 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@4 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x86 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@4 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch arm64 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@4 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch x64 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@4 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch x86 1`] = `
+[
+  "Execute command "brew install zlib sqlite3 readline "",
+  "Execute command "brew install openssl@4 "",
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`MacOSBuilder for version 3.15.3 identifies the correct additional paths to cache for arch arm64 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.15.3 identifies the correct additional paths to cache for arch arm64 for a freethreaded build 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x64 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x64 for a freethreaded build 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
+
+exports[`MacOSBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
