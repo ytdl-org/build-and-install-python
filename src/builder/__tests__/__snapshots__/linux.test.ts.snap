@@ -29967,6 +29967,222 @@ exports[`LinuxBuilder for version 3.14.10 identifies the correct additional path
 
 exports[`LinuxBuilder for version 3.14.10 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
 
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11arm64nix/tmp",
+  "Cache source directory tmpDir/CPython3.14.11arm64nix/tmp as tool Python version 3.14.11 for architecture arm64",
+  "Recursively remove path tmpDir/CPython3.14.11arm64nix/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11arm64nix",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/arm64  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.14.11/arm64/lib" --enable-loadable-sqlite-extensions --enable-optimizations "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/arm64 to tmpDir/CPython3.14.11arm64nix/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch x64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11x64nix/tmp",
+  "Cache source directory tmpDir/CPython3.14.11x64nix/tmp as tool Python version 3.14.11 for architecture x64",
+  "Recursively remove path tmpDir/CPython3.14.11x64nix/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11x64nix",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/x64  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.14.11/x64/lib" --enable-loadable-sqlite-extensions --enable-optimizations "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/x64 to tmpDir/CPython3.14.11x64nix/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during build for arch x86 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11x86nix/tmp",
+  "Cache source directory tmpDir/CPython3.14.11x86nix/tmp as tool Python version 3.14.11 for architecture x86",
+  "Recursively remove path tmpDir/CPython3.14.11x86nix/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11x86nix",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/x86  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.14.11/x86/lib" --enable-loadable-sqlite-extensions --enable-optimizations "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/x86 to tmpDir/CPython3.14.11x86nix/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch arm64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11arm64-freethreadednix/tmp",
+  "Cache source directory tmpDir/CPython3.14.11arm64-freethreadednix/tmp as tool Python version 3.14.11 for architecture arm64-freethreaded",
+  "Recursively remove path tmpDir/CPython3.14.11arm64-freethreadednix/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11arm64-freethreadednix",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/arm64-freethreaded  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.14.11/arm64-freethreaded/lib" --enable-loadable-sqlite-extensions --enable-optimizations --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/arm64-freethreaded to tmpDir/CPython3.14.11arm64-freethreadednix/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch x64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11x64-freethreadednix/tmp",
+  "Cache source directory tmpDir/CPython3.14.11x64-freethreadednix/tmp as tool Python version 3.14.11 for architecture x64-freethreaded",
+  "Recursively remove path tmpDir/CPython3.14.11x64-freethreadednix/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11x64-freethreadednix",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/x64-freethreaded  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.14.11/x64-freethreaded/lib" --enable-loadable-sqlite-extensions --enable-optimizations --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/x64-freethreaded to tmpDir/CPython3.14.11x64-freethreadednix/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded build for arch x86 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.14.11x86-freethreadednix/tmp",
+  "Cache source directory tmpDir/CPython3.14.11x86-freethreadednix/tmp as tool Python version 3.14.11 for architecture x86-freethreaded",
+  "Recursively remove path tmpDir/CPython3.14.11x86-freethreadednix/tmp",
+  "Recursively remove path toolcache/Python/3.14.11",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.14.11 to defaultDownloadPath/v3.14.11",
+  "Extract defaultDownloadPath/v3.14.11 to defaultExtractedPath/extractedv3.14.11",
+  "Recursively remove path defaultDownloadPath/v3.14.11",
+  "Copy folder defaultExtractedPath/extractedv3.14.11/python-cpython to tmpDir/CPython3.14.11x86-freethreadednix",
+  "Recursively remove path defaultExtractedPath/extractedv3.14.11",
+  "Execute command "./configure --prefix=toolcache/Python/3.14.11/x86-freethreaded  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.14.11/x86-freethreaded/lib" --enable-loadable-sqlite-extensions --enable-optimizations --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.14.11/x86-freethreaded to tmpDir/CPython3.14.11x86-freethreadednix/installDir",
+  "Recursively remove path toolcache/Python/3.14.11",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch arm64 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x64 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x86 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch arm64 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch x64 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 has a stable interaction with @actions/toolkit during postInstall for arch x86 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python314 pointing to installPath/bin/python3.14",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.14",
+  "Execute command "chmod +x installPath/bin/python3.14 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python314 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.14.11 identifies the correct additional paths to cache for arch arm64 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.14.11 identifies the correct additional paths to cache for arch arm64 for a freethreaded build 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x64 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x64 for a freethreaded build 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.14.11 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
+
 exports[`LinuxBuilder for version 3.15.0 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
 [
   "Create directory with path tmpDir/CPython3.15.0arm64nix/tmp",
@@ -30614,3 +30830,219 @@ exports[`LinuxBuilder for version 3.15.2 identifies the correct additional paths
 exports[`LinuxBuilder for version 3.15.2 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
 
 exports[`LinuxBuilder for version 3.15.2 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch arm64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3arm64nix/tmp",
+  "Cache source directory tmpDir/CPython3.15.3arm64nix/tmp as tool Python version 3.15.3 for architecture arm64",
+  "Recursively remove path tmpDir/CPython3.15.3arm64nix/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3arm64nix",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/arm64  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.15.3/arm64/lib" --enable-loadable-sqlite-extensions --enable-optimizations "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/arm64 to tmpDir/CPython3.15.3arm64nix/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch x64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3x64nix/tmp",
+  "Cache source directory tmpDir/CPython3.15.3x64nix/tmp as tool Python version 3.15.3 for architecture x64",
+  "Recursively remove path tmpDir/CPython3.15.3x64nix/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3x64nix",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/x64  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.15.3/x64/lib" --enable-loadable-sqlite-extensions --enable-optimizations "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/x64 to tmpDir/CPython3.15.3x64nix/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during build for arch x86 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3x86nix/tmp",
+  "Cache source directory tmpDir/CPython3.15.3x86nix/tmp as tool Python version 3.15.3 for architecture x86",
+  "Recursively remove path tmpDir/CPython3.15.3x86nix/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3x86nix",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/x86  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.15.3/x86/lib" --enable-loadable-sqlite-extensions --enable-optimizations "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/x86 to tmpDir/CPython3.15.3x86nix/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch arm64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3arm64-freethreadednix/tmp",
+  "Cache source directory tmpDir/CPython3.15.3arm64-freethreadednix/tmp as tool Python version 3.15.3 for architecture arm64-freethreaded",
+  "Recursively remove path tmpDir/CPython3.15.3arm64-freethreadednix/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3arm64-freethreadednix",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/arm64-freethreaded  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.15.3/arm64-freethreaded/lib" --enable-loadable-sqlite-extensions --enable-optimizations --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/arm64-freethreaded to tmpDir/CPython3.15.3arm64-freethreadednix/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch x64 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3x64-freethreadednix/tmp",
+  "Cache source directory tmpDir/CPython3.15.3x64-freethreadednix/tmp as tool Python version 3.15.3 for architecture x64-freethreaded",
+  "Recursively remove path tmpDir/CPython3.15.3x64-freethreadednix/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3x64-freethreadednix",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/x64-freethreaded  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.15.3/x64-freethreaded/lib" --enable-loadable-sqlite-extensions --enable-optimizations --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/x64-freethreaded to tmpDir/CPython3.15.3x64-freethreadednix/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded build for arch x86 1`] = `
+[
+  "Create directory with path tmpDir/CPython3.15.3x86-freethreadednix/tmp",
+  "Cache source directory tmpDir/CPython3.15.3x86-freethreadednix/tmp as tool Python version 3.15.3 for architecture x86-freethreaded",
+  "Recursively remove path tmpDir/CPython3.15.3x86-freethreadednix/tmp",
+  "Recursively remove path toolcache/Python/3.15.3",
+  "Execute command "sudo apt update "",
+  "Execute command "sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libsqlite3-dev libncursesw5-dev libreadline-dev libgdbm-dev libgdbm-compat-dev libssl-dev curl llvm libncurses5-dev xz-utils tk-dev liblzma-dev gdb lcov pkg-config libffi-dev libreadline6-dev lzma uuid-dev"",
+  "Download https://api.github.com/repos/python/cpython/zipball/refs/tags/v3.15.3 to defaultDownloadPath/v3.15.3",
+  "Extract defaultDownloadPath/v3.15.3 to defaultExtractedPath/extractedv3.15.3",
+  "Recursively remove path defaultDownloadPath/v3.15.3",
+  "Copy folder defaultExtractedPath/extractedv3.15.3/python-cpython to tmpDir/CPython3.15.3x86-freethreadednix",
+  "Recursively remove path defaultExtractedPath/extractedv3.15.3",
+  "Execute command "./configure --prefix=toolcache/Python/3.15.3/x86-freethreaded  --enable-shared LDFLAGS="-Wl,--rpath=toolcache/Python/3.15.3/x86-freethreaded/lib" --enable-loadable-sqlite-extensions --enable-optimizations --disable-gil "",
+  "Execute command "make "",
+  "Execute command "make install "",
+  "Copy folder toolcache/Python/3.15.3/x86-freethreaded to tmpDir/CPython3.15.3x86-freethreadednix/installDir",
+  "Recursively remove path toolcache/Python/3.15.3",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch arm64 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x64 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during freethreaded postInstall for arch x86 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch arm64 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch x64 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 has a stable interaction with @actions/toolkit during postInstall for arch x86 1`] = `
+[
+  "Create symlink in path installPath/python pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python315 pointing to installPath/bin/python3.15",
+  "Create symlink in path installPath/bin/python pointing to installPath/bin/python3.15",
+  "Execute command "chmod +x installPath/bin/python3.15 "",
+  "Execute command "chmod +x installPath/python "",
+  "Execute command "chmod +x installPath/bin/python315 "",
+  "Execute command "chmod +x installPath/bin/python "",
+  "Execute command "chmod +x installPath/bin/python3 "",
+]
+`;
+
+exports[`LinuxBuilder for version 3.15.3 identifies the correct additional paths to cache for arch arm64 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.15.3 identifies the correct additional paths to cache for arch arm64 for a freethreaded build 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x64 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x64 for a freethreaded build 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x86 1`] = `[]`;
+
+exports[`LinuxBuilder for version 3.15.3 identifies the correct additional paths to cache for arch x86 for a freethreaded build 1`] = `[]`;
